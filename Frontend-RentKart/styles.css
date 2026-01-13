@@ -1,0 +1,29 @@
+body {
+  background-color: #343a40;
+  color: white;
+}
+
+.container {
+  background-color: #495057;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h3 {
+  font-size: 2em;
+  text-align: center;
+}
+
+.form-control {
+  background-color: #6c757d;
+  color: white;
+}
+
+button {
+  background-color: #007bff;
+}
+
+.alert-info {
+  background-color: #17a2b8;
+}

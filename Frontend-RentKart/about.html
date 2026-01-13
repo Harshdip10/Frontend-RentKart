@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - RentKart</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #F7F7F7;
+            font-family: Arial, sans-serif;
+        }
+        .hero {
+            background: url('https://via.placeholder.com/1200x500.png?text=About+RentKart') no-repeat center center;
+            background-size: cover;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 50px;
+            font-weight: bold;
+        }
+        .section-title {
+            text-align: center;
+            font-weight: bold;
+            color: #1D3C6C;
+            margin-bottom: 40px;
+        }
+        .about-section, .mission-vision, .contact-section {
+            padding: 60px 0;
+        }
+        .about-text, .mission-text {
+            text-align: center;
+            font-size: 18px;
+            line-height: 1.6;
+            color: #333;
+        }
+        .team-member {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .team-member img {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+        }
+        .team-member h4 {
+            margin-top: 15px;
+            font-size: 22px;
+        }
+        .contact-form input, .contact-form textarea {
+            margin-bottom: 15px;
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+        .contact-form button {
+            width: 100%;
+            padding: 12px;
+            background-color: #1D3C6C;
+            color: white;
+            border: none;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+        .contact-form button:hover {
+            background-color: #FF6F00;
+            cursor: pointer;
+        }
+        .contact-info {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 16px;
+        }
+        .navbar {
+            background-color: #2F2F2F;
+        }
+        .navbar-brand {
+            font-weight: bold;
+            color: #FFFFFF;
+        }
+        .navbar-nav .nav-link {
+            color: #FFFFFF !important;
+        }
+        .navbar-nav .nav-link:hover {
+            color: #FF6F00 !important;
+        }
+    </style>
+</head>
+<body>
+     
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="homepage.html">RentKart</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Living Room</a></li>
+                            <li><a class="dropdown-item" href="#">Kitchenware</a></li>
+                            <li><a class="dropdown-item" href="#">Transport</a></li>
+                            <li><a class="dropdown-item" href="#">Others</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login/Sign Up</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 style="color: gray;">RentKart</h1>
+            <p style="color: gray;">Rent the Best. Use it for a While. Return it When Done.</p>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">Our Story</h2>
+            <div class="about-text">
+                <p>RentKart was founded with a simple idea in mind: to make everyday living more affordable and convenient by allowing people to rent products they need instead of owning them. From furniture to kitchenware, from electronics to transport, we aim to provide an easy, flexible, and sustainable way for people to get the items they need, when they need them.</p>
+                <p>What started as a small local rental service has now grown into a trusted platform, serving thousands of customers across the country. We strive to help our customers save money while enjoying high-quality products and exceptional service.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="mission-vision bg-light">
+        <div class="container">
+            <h2 class="section-title">Mission & Vision</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="mission-text">
+                        <h4>Our Mission</h4>
+                        <p>Our mission is to empower people to live more affordably, sustainably, and flexibly by providing an easy-to-use platform for renting high-quality products. Whether you need furniture for your home, kitchenware for a short-term event, or transport for a trip, RentKart is here to provide you with the best products at the best prices.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="mission-text">
+                        <h4>Our Vision</h4>
+                        <p>Our vision is to become the leading platform for product rentals, redefining the way people access everyday products. We believe in creating a world where ownership is no longer a burden, and flexibility is the new norm. With RentKart, you can rent it, use it, and return it with ease.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet the Team Section -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">Meet the Team</h2>
+            <div class="row">
+                <div class="col-md-3 team-member">
+                    <img src="images/members.jpg" alt="Team Member">
+                    <h4>Sakshi</h4>
+                    <p>CEO</p>
+                    <hr>
+                </div>
+                <div class="col-md-3 team-member">
+                    <img src="images/members.jpg" alt="Team Member">
+                    <h4>Aryak</h4>
+                    <p>CFO</p>
+                </div>
+                <hr>
+                <div class="col-md-3 team-member">
+                    <img src="images/members.jpg" alt="Team Member">
+                    <h4>Harshdip</h4>
+                    <p>CMO</p>
+                    <div class="col-md-3 team-member">
+                    <img src="images/members.jpg" alt="Team Member">
+                    <h4>Harman</h4>
+                    <p>CTO</p>
+                    <div class="col-md-3 team-member">
+                    <img src="images/members.jpg" alt="Team Member">
+                    <h4>Sumit</h4>
+                    <p>COO</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section class="contact-section bg-light">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" placeholder="Your Message" rows="4" required></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+
+            <div class="contact-info">
+                <p>Email: support@rentkart.com</p>
+                <p>Phone: +1 800 123 4567</p>
+                <p>Address: TCS Cypress, Hinjewadi</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS & Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+
+</body>
+</html>

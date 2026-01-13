@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="authApp">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ isLogin ? 'Login' : 'Register' }}</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AngularJS -->
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+
+</head>
+
+<body ng-controller="LoginController">
+
+<div class="container mt-5" style="max-width: 400px;">
+  <h3 class="text-center mb-4" style="color: aliceblue;"> {{ isLogin ? 'Login' : 'Register' }} </h3>
+
+  <form ng-submit="submitForm($event)">  
+    <!-- Name field (only visible during registration) -->
+    <div class="mb-3" ng-show="!isLogin">
+      <label style="color: aliceblue;">Name</label>
+      <input type="text" class="form-control" ng-model="user.name" required>
+    </div>
+
+    <!-- Email field (always visible) -->
+    <div class="mb-3">
+      <label style="color: aliceblue;">Email</label>
+      <input type="email" class="form-control" ng-model="user.email" required>
+    </div>
+
+    <!-- Password field -->
+    <div class="mb-3">
+      <label style="color: aliceblue;">Password</label>
+      <input type="password" class="form-control" ng-model="user.password" required>
+    </div>
+
+    <!-- Phone field (only visible during registration) -->
+    <div class="mb-3" ng-show="!isLogin">
+      <label style="color: aliceblue;">Phone</label>
+      <input type="text" class="form-control" ng-model="user.phone" required>
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100">
+      {{ isLogin ? 'Login' : 'Register' }}
+    </button>
+
+  </form>
+
+  <div class="text-center mt-3">
+    <a href="" ng-click="toggleForm()">
+      {{ isLogin ? 'Create an account' : 'Already have an account?' }}
+    </a>
+  </div>
+
+  <div class="alert alert-info mt-3" ng-if="message">
+    {{ message }}
+  </div>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>
